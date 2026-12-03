@@ -9,24 +9,28 @@ tags:
 ---
 
 Tidelift (acquired by Sonar) has decided to end their Lifter program by the end
-of the year. Over the last two years - ever since Cucumber returned to Community
-Ownership - this program has provided us with over $4000 each month.
+of the year. 
 
+Over the last two years - ever since Cucumber returned to Community Ownership -
+Tidelift has provided us with a regular and reliable source of funding. This
+made it possible for me, Luke, and Dave to work on Cucumber on a regular basis.
 We'd like to thank Tidelift for their support in making Open Source sustainable.
-The regular and reliable income stream made it possible for me, Luke and Dave to
-work on Cucumber on a regular basis.
 
-Unfortunately, while Tidelift wasn't the only source of funding it did amount to 
-81% of the total. With this amount of funding gone, we'll certainly have to 
-reprioritize. 
+Unfortunately, the funding from Tidelift amounted to over $4000 each month, which
+comes down to about 81% of our total budget. While Tidelift was not our
+only source of funding we'll certainly have to reprioritize.
 
 So! If you or your company is using Cucumber, consider Sponsoring us through
 [Open Collective](https://cucumber.io/sponsors) or 
 [GitHub Sponsors](https://github.com/sponsors/cucumber).
 
+<!-- truncate -->
+
 ---
 
 <div align="center">
+
 ![](/img/blog/tidelift-lifter-program-notice-of-termination.png)
+
 </div>
 
