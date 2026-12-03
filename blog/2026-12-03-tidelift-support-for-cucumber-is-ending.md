@@ -17,8 +17,8 @@ made it possible for me, Luke, and Dave to work on Cucumber on a regular basis.
 We'd like to thank Tidelift for their support in making Open Source sustainable.
 
 Unfortunately, the funding from Tidelift amounted to over $4000 each month, which
-comes down to about 81% of our total budget. While Tidelift was not our
-only source of funding we'll certainly have to reprioritize.
+was the majority of our budget. While Tidelift was not our only source of
+funding we'll certainly have to reprioritize.
 
 So! If you or your company is using Cucumber, consider Sponsoring us through
 [Open Collective](https://cucumber.io/sponsors) or 
