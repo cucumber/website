@@ -11,7 +11,7 @@ tags:
 Tidelift (acquired by Sonar) has decided to end their Lifter program by the end
 of the year. 
 
-Over the last two years - ever since Cucumber returned to Community Ownership -
+Over the last two years - ever since Cucumber [returned to community ownership](/blog/open-source/cucumber-is-back-in-community-ownership) -
 Tidelift has provided us with a regular and reliable source of funding. This
 made it possible for me, Luke, and Dave to work on Cucumber on a regular basis.
 We'd like to thank Tidelift for their support in making Open Source sustainable.
