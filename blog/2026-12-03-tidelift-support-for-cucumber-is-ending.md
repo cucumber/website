@@ -13,7 +13,7 @@ of the year.
 
 Over the last two years - ever since Cucumber [returned to community ownership](/blog/open-source/cucumber-is-back-in-community-ownership) -
 Tidelift has provided us with a regular and reliable source of funding. This
-made it possible for me, Luke, and Dave to work on Cucumber on a regular basis.
+made it possible for me, Luke, and David to work on Cucumber on a regular basis.
 We'd like to thank Tidelift for their support in making Open Source sustainable.
 
 Unfortunately, the funding from Tidelift amounted to over $4000 each month, which
