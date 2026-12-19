@@ -3,5 +3,10 @@
     "name": "TestMu AI",
     "logo": "/img/sponsors/testmuai.svg",
     "url": "https://www.testmuai.com"
+  },
+  {
+    "name": "Lean Software Production",
+    "logo": "/img/sponsors/lean-software-production.svg",
+    "url": "https://leansoftware.ai"
   }
 ]
