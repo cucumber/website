@@ -66,5 +66,13 @@
   },
   "engines": {
     "node": ">=18.0"
+  },
+  "overrides": {
+    "docusaurus-plugin-sass": {
+      "sass": "$sass"
+    },
+    "vite": {
+      "sass": "$sass"
+    }
   }
 }
