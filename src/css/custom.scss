@@ -1,3 +1,5 @@
+@use 'sass:color';
+
 /* Define brand colors */
 :root {
   --color-cucumber-green-pale: #39b54a;
@@ -18,13 +20,13 @@
 /* Infima light theme */
 :root {
   --ifm-background-color: white;
-  --ifm-color-primary-lightest: #{lighten(#39b54a, 10%)};
+  --ifm-color-primary-lightest: #{color.adjust(#39b54a, $lightness: 10%)};
   --ifm-color-primary-lighter: #39b54a;
   --ifm-color-primary-light: #39b54a;
   --ifm-color-primary: #00a818;
-  --ifm-color-primary-dark: #{darken(#39b54a, 10%)};
-  --ifm-color-primary-darker: #{darken(#39b54a, 10%)};
-  --ifm-color-primary-darkest: #{darken(#39b54a, 20%)};
+  --ifm-color-primary-dark: #{color.adjust(#39b54a, $lightness: -10%)};
+  --ifm-color-primary-darker: #{color.adjust(#39b54a, $lightness: -10%)};
+  --ifm-color-primary-darkest: #{color.adjust(#39b54a, $lightness: -20%)};
   --ifm-color-secondary-lightest: var(--color-slate-50);
   --ifm-color-secondary-lighter: var(--color-slate-100);
   --ifm-color-secondary-light: var(--color-slate-100);
@@ -77,8 +79,8 @@
     135deg,
     #39b54a,
     #39b54a 10px,
-    darken(#39b54a, 5%) 10px,
-    darken(#39b54a, 5%) 20px
+    color.adjust(#39b54a, $lightness: -5%) 10px,
+    color.adjust(#39b54a, $lightness: -5%) 20px
   );
   color: white !important;
   font-weight: bold;

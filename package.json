@@ -34,7 +34,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-error-boundary": "^6.0.0",
-    "sass": "^1.69.3"
+    "sass": "^2.0.0"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
@@ -66,5 +66,13 @@
   },
   "engines": {
     "node": ">=18.0"
+  },
+  "overrides": {
+    "docusaurus-plugin-sass": {
+      "sass": "$sass"
+    },
+    "vite": {
+      "sass": "$sass"
+    }
   }
 }
